@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HIKMATLAR XAZINASI — Soʻzlarda yashiringan hikmatlar</title>
+<meta name="claude:search" content="Oʻzbek tilidagi adabiy iqtiboslar sayti. Iqtiboslarni qidirish, turkum boʻyicha saralash, nusxa olish, ulashish, saqlash va rasm qilib yuklab olish mumkin. Mualliflar va asarlar boʻlimi, sevimlilar va shaxsiy toʻplamlar bor. Ochiq-jigarrang ranglarda, yorugʻ va qorongʻi rejimda.">
+<meta name="description" content="HIKMATLAR XAZINASI — oʻzbek va jahon adiblarining iqtiboslari, mualliflari va asarlari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F1E3;--bg2:#EDE3CC;--ink:#2A1B12;--soft:#4A3426;--gold:#8C6B2F;--card:rgba(255,255,255,.55);--line:rgba(42,27,18,.16);color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1B120C;--bg2:#2A1B12;--ink:#F7F1E3;--soft:#EDE3CC;--gold:#C9A45C;--card:rgba(255,255,255,.05);--line:rgba(247,241,227,.18);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1B120C;--bg2:#2A1B12;--ink:#F7F1E3;--soft:#EDE3CC;--gold:#C9A45C;--card:rgba(255,255,255,.05);--line:rgba(247,241,227,.18);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3,.q{font-family:"Cormorant Garamond",Georgia,serif;margin:0}
+a{color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{max-width:1100px;margin:auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.logo{font:700 22px "Cormorant Garamond",Georgia,serif;letter-spacing:.04em;text-decoration:none}
+nav .links{flex:1;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px}
+nav .links a{text-decoration:none}nav .links a:hover,nav .links a.on{color:var(--gold)}
+main{max-width:1100px;margin:auto;padding:36px 16px 60px}
+section{margin-top:56px}
+h1{font-size:clamp(40px,8vw,76px);line-height:1.05;font-weight:600}
+h2{font-size:34px;font-weight:600;margin-bottom:16px}
+.hero{text-align:center;padding:30px 0 0;animation:rise .8s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+input,textarea,select{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(140,107,47,.25)}
+select option{color:#2A1B12}
+.btn,.ghost{font:500 14px Manrope,sans-serif;border-radius:10px;padding:10px 18px;cursor:pointer;text-decoration:none;display:inline-block;border:1px solid var(--ink);transition:.2s}
+.btn{background:var(--ink);color:var(--bg)}.btn:hover{opacity:.85}
+.ghost{background:none;color:var(--ink);border-color:var(--line);padding:6px 12px}.ghost:hover,.ghost.on{background:var(--bg2)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.search{max-width:560px;margin:28px auto 14px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.card{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
+.q{font-size:23px;font-style:italic;line-height:1.45}
+.src{margin-top:12px;font-size:14px}.src b{color:var(--gold)}
+.acts{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
+.av{width:72px;height:72px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font:600 30px "Cormorant Garamond",serif;flex:none}
+.pad{display:flex;gap:14px;align-items:center}
+.muted{opacity:.7}
+.tablar{overflow-x:auto}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;font-size:14px;opacity:0;pointer-events:none;transition:.3s}
+.toast.on{opacity:1}
+form.f{display:grid;gap:10px;max-width:520px}
+footer{border-top:1px solid var(--line);text-align:center;padding:24px 16px;font-size:14px;opacity:.7}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="#">HIKMATLAR XAZINASI</a>
+<div class="links">
+<a href="#iqtiboslar">Iqtiboslar</a><a href="#mualliflar">Mualliflar</a><a href="#asarlar">Asarlar</a><a href="#sevimlilar">Sevimlilar</a><a href="#toplamlar">Toʻplamlar</a><span id="auth" style="display:contents"></span>
+</div>
+<button class="ghost" id="mavzu" aria-label="Yorugʻ yoki qorongʻi rejimni almashtirish">Mavzu</button>
+</nav></header>
+<main id="app"></main>
+<footer>© 2026 HIKMATLAR XAZINASI. Barcha huquqlar himoyalangan.</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+// ====== SOZLAMA: Supabase → Project Settings → API sahifasidagi qiymatlar ======
+// Faqat Project URL va anon (publishable) kalitni yozing. service_role kalitni BU YERGA YOZMANG!
+var SUPABASE_URL="https://lysrokyveawruppezsuu.supabase.co";
+var SUPABASE_ANON_KEY="sb_publishable_lW1ys-nrNieoH-ANsVvanQ_28EpecBB";
+// ================================================================================
+var CFG_OK=SUPABASE_URL.indexOf("SIZNING")<0&&SUPABASE_ANON_KEY.indexOf("SIZNING")<0;
+var sb=CFG_OK?supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{auth:{flowType:"pkce"}}):null;
+var S={authors:[],works:[],quotes:[],allq:[],cats:[],catRows:[],favs:[],cols:[]},U=null,ROLE="user",E=null,AM="kirish",Q="",C="";
+function colSel(){return S.cols.length?'<select data-col aria-label="Toʻplamga qoʻshish" style="width:auto;padding:6px 10px;font-size:14px"><option value="">Toʻplamga qoʻshish</option>'+S.cols.map(function(c){return '<option value="'+c.id+'">'+esc(c.name)+'</option>'}).join("")+'</select>':''}
+function slug(s){return s.toLowerCase().replace(/[\u02bb\u02bc\u2018\u2019'`]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+function fd(f){var d={};new FormData(f).forEach(function(v,k){d[k]=String(v).trim()});return d}
+function errUz(m){m=m||"";return m.indexOf("Invalid login")>-1?"Email yoki parol notoʻgʻri.":m.indexOf("already")>-1?"Bu email allaqachon roʻyxatdan oʻtgan.":m.indexOf("at least")>-1?"Parol kamida 6 ta belgidan iborat boʻlishi kerak.":m.indexOf("not confirmed")>-1?"Emailingiz hali tasdiqlanmagan. Pochtangizni tekshiring.":"Xatolik yuz berdi. Qayta urinib koʻring."}
+async function loadAll(){
+ var r=await Promise.all([sb.from("authors").select("*").order("name"),sb.from("works").select("*").order("title"),sb.from("categories").select("*").order("name"),sb.from("quotes").select("*").order("created_at",{ascending:false})]);
+ if(r.some(function(x){return x.error}))throw new Error("db");
+ S.authors=r[0].data.map(function(a){return{id:a.id,name:a.name,born:a.born_year,died:a.died_year,country:a.country,bio:a.bio||""}});
+ S.works=r[1].data.map(function(w){return{id:w.id,title:w.title,a:w.author_id,desc:w.description||""}});
+ S.catRows=r[2].data;S.cats=S.catRows.map(function(c){return c.name});
+ var cn={};S.catRows.forEach(function(c){cn[c.id]=c.name});
+ S.allq=r[3].data.map(function(q){return{id:q.id,text:q.text,a:q.author_id||"",w:q.work_id||"",m:q.source_note||"",cat:cn[q.category_id]||"",cid:q.category_id||"",st:q.status}});
+ S.quotes=S.allq.filter(function(q){return q.st==="nashrda"});
+ S.favs=[];S.cols=[];
+ if(U){var u=await Promise.all([sb.from("favorites").select("quote_id"),sb.from("collections").select("id,name,collection_items(quote_id)").order("created_at")]);
+  S.favs=(u[0].data||[]).map(function(f){return f.quote_id});
+  S.cols=(u[1].data||[]).map(function(c){return{id:c.id,name:c.name,q:(c.collection_items||[]).map(function(i){return i.quote_id})}})}}
+async function initAuth(){var s=await sb.auth.getSession();U=s.data.session?s.data.session.user:null;ROLE="user";
+ if(U){var p=await sb.from("profiles").select("role").eq("id",U.id).single();if(p.data)ROLE=p.data.role}
+ $("#auth").innerHTML=(ROLE==="admin"?'<a href="#boshqaruv">Boshqaruv paneli</a>':'')+(U?'<a href="#" data-act="chiq">Chiqish</a>':'<a href="#kirish">Kirish</a>')}
+async function boot(){try{await initAuth();await loadAll();route()}catch(e){$("#app").innerHTML='<p role="alert">Maʼlumotlar bazasiga ulanib boʻlmadi. Sozlamalarni tekshiring va sahifani qayta yuklang.</p>'}}
+function setup(){$("#app").innerHTML='<h1 style="font-size:44px">Sozlash kerak</h1><p style="max-width:640px">Sayt maʼlumotlar bazasiga ulanishi uchun shu faylning boshidagi (<code>&lt;script&gt;</code> ichidagi) ikkita qiymatni almashtiring:</p><pre style="overflow-x:auto;background:var(--bg2);padding:14px;border-radius:10px">var SUPABASE_URL="https://sizning-loyiha.supabase.co";\nvar SUPABASE_ANON_KEY="eyJ...";</pre><p style="max-width:640px">Ikkalasi ham Supabase → Project Settings → API sahifasida turadi. Faqat <b>anon (publishable)</b> kalitni qoʻying. <b>service_role</b> kalitni hech qachon bu faylga yozmang.</p>'}
+var $=function(s){return document.querySelector(s)};
+function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function A(id){return S.authors.filter(function(a){return a.id===id})[0]}
+function W(id){return S.works.filter(function(w){return w.id===id})[0]}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");setTimeout(function(){t.classList.remove("on")},2000)}
+function src(q){var a=A(q.a),w=W(q.w);return [a&&a.name,w&&w.title,q.m].filter(Boolean).join(", ")}
+function card(q){
+ var a=A(q.a),w=W(q.w),f=S.favs.indexOf(q.id)>-1;
+ return '<figure class="card" style="margin:0"><blockquote class="q" style="margin:0">«'+esc(q.text)+'»</blockquote>'+
+ '<figcaption class="src">'+(a?'<b>'+esc(a.name)+'</b>':'')+(w?(a?', ':'')+'<span class="muted">'+esc(w.title)+'</span>':'')+(q.m?(a||w?', ':'')+'<span class="muted">'+esc(q.m)+'</span>':'')+(q.cat?' <span class="muted">#'+esc(q.cat)+'</span>':'')+'</figcaption>'+
+ '<div class="acts" data-id="'+q.id+'"><button class="ghost" data-act="nusxa">Nusxa olish</button><button class="ghost" data-act="ulash">Ulashish</button><button class="ghost'+(f?' on':'')+'" data-act="sev">'+(f?'Saqlangan':'Saqlash')+'</button><button class="ghost" data-act="rasm">Rasm yuklab olish</button>'+colSel()+'</div></figure>'}
+function list(qs){return qs.length?'<div class="grid">'+qs.map(card).join("")+'</div>':'<p class="muted">Hozircha iqtibos yoʻq. Iqtiboslarni faqat administrator qoʻshadi.</p>'}
+function authorCard(a){var n=S.quotes.filter(function(q){return q.a===a.id}).length;
+ return '<div class="card"><div class="pad"><div class="av">'+esc(a.name[0])+'</div><div><h3 style="font-size:24px">'+esc(a.name)+'</h3><div class="muted" style="font-size:14px">'+esc([a.born&&(a.born+(a.died?"–"+a.died:"")),a.country].filter(Boolean).join(", "))+'</div></div></div>'+
+ (a.bio?'<p>'+esc(a.bio)+'</p>':'')+'<p class="muted" style="font-size:14px">Iqtiboslar: '+n+'</p><div><a class="ghost" href="#iqtiboslar" data-q="'+esc(a.name)+'">Iqtiboslarini koʻrish</a></div></div>'}
+function nz(s){return String(s).toLowerCase().replace(/[\u02bb\u02bc\u2018\u2019'`]/g,"")}
+function filt(){var q=nz(Q);return S.quotes.filter(function(x){
+ if(C&&x.cat!==C)return false;if(!q)return true;
+ return nz(x.text+" "+src(x)).indexOf(q)>-1})}
+function chips(){return '<div class="row" style="margin:14px 0">'+['<button class="ghost'+(C?'':' on')+'" data-cat="">Barchasi</button>'].concat(S.cats.map(function(c){return '<button class="ghost'+(C===c?' on':'')+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>'})).join("")+'</div>'}
+var V={
+home:function(){
+ var d=Math.floor(Date.now()/864e5),dq=S.quotes.length?S.quotes[d%S.quotes.length]:null;
+ return '<div class="hero"><h1>Soʻzlarda yashiringan hikmatlar</h1><form class="search row" id="sf" role="search" style="flex-wrap:nowrap"><input id="sq" placeholder="Muallif, asar yoki soʻz boʻyicha qidiring" aria-label="Qidiruv"><button class="btn">Qidirish</button></form><button class="ghost" data-act="tasodif">Tasodifiy iqtibos</button></div>'+
+ '<section><h2>Kun iqtibosi</h2>'+(dq?card(dq):'<p class="muted">Iqtiboslar qoʻshilgach, kun iqtibosi shu yerda koʻrinadi.</p>')+'</section>'+
+ '<section><h2>Mashhur mualliflar</h2><div class="grid">'+S.authors.slice(0,6).map(authorCard).join("")+'</div></section>'+
+ '<section><h2>Mashhur asarlar</h2>'+V.asarlar(1)+'</section>'+
+ '<section><h2>Eng soʻnggi iqtiboslar</h2>'+list(S.quotes.slice(-4).reverse())+'</section>'+
+ '<section><h2>Mashhur turkumlar</h2><div class="row">'+S.cats.map(function(c){return '<a class="ghost" href="#iqtiboslar" data-cat="'+esc(c)+'">'+esc(c)+'</a>'}).join("")+'</div></section>'},
+iqtiboslar:function(){return '<h1 style="font-size:54px">Iqtiboslar</h1><div style="max-width:560px;margin-top:18px"><input id="fq" value="'+esc(Q)+'" placeholder="Muallif, asar yoki soʻz boʻyicha qidiring" aria-label="Qidiruv"></div><div id="chips">'+chips()+'</div><div id="res">'+list(filt().slice().reverse())+'</div>'},
+mualliflar:function(){return '<h1 style="font-size:54px">Mualliflar</h1><section style="margin-top:24px"><div class="grid">'+S.authors.map(authorCard).join("")+'</div></section>'},
+asarlar:function(mini){
+ if(!S.works.length)return '<p class="muted">Asarlar administrator tomonidan qoʻshiladi.</p>';
+ var h='<div class="grid">'+S.works.map(function(w){var a=A(w.a),qs=S.quotes.filter(function(q){return q.w===w.id}).length;
+ return '<div class="card"><h3 style="font-size:26px">'+esc(w.title)+'</h3><div style="color:var(--gold)">'+esc(a?a.name:"")+'</div><p>'+esc(w.desc||"")+'</p><p class="muted" style="font-size:14px">Iqtiboslar: '+qs+'</p></div>'}).join("")+'</div>';
+ return mini?h:'<h1 style="font-size:54px">Asarlar kutubxonasi</h1><section style="margin-top:24px">'+h+'</section>'},
+sevimlilar:function(){return '<h1 style="font-size:54px">Sevimli iqtiboslar</h1><section style="margin-top:24px">'+list(S.quotes.filter(function(q){return S.favs.indexOf(q.id)>-1}))+'</section>'},
+toplamlar:function(){
+ return '<h1 style="font-size:54px">Shaxsiy toʻplamlar</h1><form class="f" data-f="c" style="margin-top:20px;grid-template-columns:1fr auto"><input name="name" placeholder="Yangi toʻplam nomi" required aria-label="Toʻplam nomi"><button class="btn">Yaratish</button></form>'+
+ (S.cols.length?S.cols.map(function(c){var qs=S.quotes.filter(function(q){return c.q.indexOf(q.id)>-1});
+ return '<section><div class="row" style="justify-content:space-between;align-items:center"><h2 style="margin:0">'+esc(c.name)+' <span class="muted" style="font-size:20px">('+qs.length+')</span></h2><button class="ghost" data-cdel="'+c.id+'">Toʻplamni oʻchirish</button></div><div style="margin-top:16px">'+(qs.length?'<div class="grid">'+qs.map(function(q){return card(q)+'<button class="ghost" style="justify-self:start" data-rm="'+c.id+'|'+q.id+'">Toʻplamdan chiqarish</button>'}).join("")+'</div>':'<p class="muted">Bu toʻplam hozircha boʻsh. Iqtibos kartasidagi «Toʻplamga qoʻshish» orqali qoʻshing.</p>')+'</div></section>'}).join(""):'<p class="muted" style="margin-top:20px">Hali toʻplam yaratmagansiz. Yuqoridagi maydonga nom yozing.</p>')},
+kirish:function(){var r=AM==="royxat";return '<div style="max-width:420px;margin:auto"><h1 style="font-size:44px">'+(r?"Roʻyxatdan oʻtish":"Hisobga kirish")+'</h1><button class="ghost" style="width:100%;margin-top:20px;padding:10px" data-act="google">Google orqali davom etish</button><form class="f" data-f="auth" style="margin-top:16px">'+(r?'<input name="ism" placeholder="Ismingiz" required aria-label="Ism">':'')+'<input name="email" type="email" placeholder="Elektron pochta (masalan, ism@gmail.com)" required aria-label="Elektron pochta"><input name="parol" type="password" minlength="6" placeholder="Parol (kamida 6 ta belgi)" required aria-label="Parol"><button class="btn">'+(r?"Roʻyxatdan oʻtish":"Kirish")+'</button></form><p id="am" role="alert" style="color:var(--gold)"></p><button class="ghost" data-act="amtog">'+(r?"Hisobingiz bormi? Kiring":"Hisobingiz yoʻqmi? Roʻyxatdan oʻting")+'</button></div>'},
+boshqaruv:function(){
+ if(!U)return '<p>Bu boʻlimga kirish uchun <a href="#kirish" style="color:var(--gold)">hisobingizga kiring</a>.</p>';
+ if(ROLE!=="admin")return '<h1 style="font-size:44px">Ruxsat yoʻq</h1><p class="muted">Bu sahifaga faqat administrator kira oladi.</p>';
+ var eo=function(t){return E&&E.t===t?E.o:{}},eq=eo("q"),ea=eo("a"),ew=eo("w"),ec=eo("c"),v=function(x){return esc(x==null?"":x)};
+ var cancel=function(t){return E&&E.t===t?'<button type="button" class="ghost" data-ecancel="1">Bekor qilish</button>':''};
+ var ttl=function(t,n){return '<h2>'+n+(E&&E.t===t?'ni tahrirlash':' qoʻshish')+'</h2>'};
+ var opts=function(rows,k,sel,none){return '<option value="">'+none+'</option>'+rows.map(function(r){return '<option value="'+r.id+'"'+(r.id===sel?' selected':'')+'>'+esc(r[k])+'</option>'}).join("")};
+ var row=function(t,id,label){return '<li style="display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)"><span>'+label+'</span><span class="row" style="flex:none;flex-wrap:nowrap"><button class="ghost" data-ed="'+t+'|'+id+'">Tahrirlash</button><button class="ghost" data-dl="'+t+'|'+id+'">Oʻchirish</button></span></li>'};
+ return '<h1 style="font-size:54px">Boshqaruv paneli</h1><section class="grid" style="align-items:start">'+
+ '<form class="f" data-f="aq">'+ttl("q","Iqtibos")+'<textarea name="text" rows="4" required placeholder="Iqtibos matni" aria-label="Iqtibos matni">'+v(eq.text)+'</textarea><select name="a" aria-label="Muallif">'+opts(S.authors,"name",eq.a,"Muallifni tanlang")+'</select><select name="w" aria-label="Asar">'+opts(S.works,"title",eq.w,"Asarni tanlang")+'</select><select name="c" aria-label="Turkum">'+opts(S.catRows,"name",eq.cid,"Turkumni tanlang")+'</select><select name="st" aria-label="Holat"><option value="nashrda"'+(eq.st!=="tekshiruvda"?' selected':'')+'>Nashrda</option><option value="tekshiruvda"'+(eq.st==="tekshiruvda"?' selected':'')+'>Tekshiruvda (yopiq)</option></select><input name="m" value="'+v(eq.m)+'" placeholder="Manba izohi (masalan, sud nutqi)" aria-label="Manba izohi"><div class="row"><button class="btn">Saqlash</button>'+cancel("q")+'</div></form>'+
+ '<form class="f" data-f="aa">'+ttl("a","Muallif")+'<input name="name" required value="'+v(ea.name)+'" placeholder="Toʻliq ismi" aria-label="Toʻliq ismi"><input name="country" value="'+v(ea.country)+'" placeholder="Davlat" aria-label="Davlat"><div class="row"><input name="born" value="'+v(ea.born)+'" placeholder="Tugʻilgan yil" inputmode="numeric" style="flex:1" aria-label="Tugʻilgan yil"><input name="died" value="'+v(ea.died)+'" placeholder="Vafot yili" inputmode="numeric" style="flex:1" aria-label="Vafot yili"></div><textarea name="bio" rows="3" placeholder="Qisqacha tarjimai hol" aria-label="Tarjimai hol">'+v(ea.bio)+'</textarea><div class="row"><button class="btn">Saqlash</button>'+cancel("a")+'</div></form>'+
+ '<form class="f" data-f="aw">'+ttl("w","Asar")+'<input name="title" required value="'+v(ew.title)+'" placeholder="Asar nomi" aria-label="Asar nomi"><select name="a" aria-label="Muallif">'+opts(S.authors,"name",ew.a,"Muallifni tanlang")+'</select><textarea name="desc" rows="3" placeholder="Qisqacha tavsif" aria-label="Tavsif">'+v(ew.desc)+'</textarea><div class="row"><button class="btn">Saqlash</button>'+cancel("w")+'</div></form>'+
+ '<form class="f" data-f="ac">'+ttl("c","Turkum")+'<input name="name" required value="'+v(ec.name)+'" placeholder="Turkum nomi" aria-label="Turkum nomi"><div class="row"><button class="btn">Saqlash</button>'+cancel("c")+'</div></form></section>'+
+ '<section><h2>Iqtiboslar ('+S.allq.length+')</h2><ul style="list-style:none;padding:0">'+S.allq.map(function(q){return row("q",q.id,'«'+esc(q.text.slice(0,90))+(q.text.length>90?'…':'')+'»'+(q.st!=="nashrda"?' <b style="color:var(--gold)">[tekshiruvda]</b>':''))}).join("")+'</ul></section>'+
+ '<section class="grid" style="align-items:start"><div><h2>Mualliflar</h2><ul style="list-style:none;padding:0">'+S.authors.map(function(a){return row("a",a.id,esc(a.name))}).join("")+'</ul></div><div><h2>Asarlar</h2><ul style="list-style:none;padding:0">'+S.works.map(function(w){return row("w",w.id,esc(w.title))}).join("")+'</ul></div><div><h2>Turkumlar</h2><ul style="list-style:none;padding:0">'+S.catRows.map(function(c){return row("c",c.id,esc(c.name))}).join("")+'</ul></div></section>'}
+};
+function route(){
+ var h=location.hash.slice(1),v=V[h]?h:"home";
+ if(v!=="boshqaruv")E=null;
+ if(!U&&(v==="sevimlilar"||v==="toplamlar")){$("#app").innerHTML='<p>Bu boʻlimdan foydalanish uchun <a href="#kirish" style="color:var(--gold)">hisobingizga kiring</a>.</p>';return}
+ $("#app").innerHTML=V[v]();
+ document.querySelectorAll("nav .links a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+v)});
+ var sf=$("#sf");if(sf)sf.onsubmit=function(e){e.preventDefault();Q=$("#sq").value;C="";location.hash="iqtiboslar"};
+ var fq=$("#fq");if(fq)fq.oninput=function(){Q=fq.value;$("#res").innerHTML=list(filt().slice().reverse())};
+ window.scrollTo(0,0)}
+window.addEventListener("hashchange",route);
+function wrap(x,t,m){var L=[],l="";t.split(/\s+/).forEach(function(w){var s=l?l+" "+w:w;if(x.measureText(s).width>m&&l){L.push(l);l=w}else l=s});if(l)L.push(l);return L}
+function rasm(q){
+ var c=document.createElement("canvas");c.width=c.height=1080;var x=c.getContext("2d");
+ x.fillStyle="#F7F1E3";x.fillRect(0,0,1080,1080);x.strokeStyle="#8C6B2F";x.lineWidth=3;x.strokeRect(50,50,980,980);
+ x.fillStyle="#2A1B12";x.textAlign="center";var f="Georgia,serif",sz=56,L=[];
+ for(;sz>=30;sz-=4){x.font="italic "+sz+"px "+f;L=wrap(x,q.text,800);if(L.length*sz*1.4<640)break}
+ var top=540-L.length*sz*.7;L.forEach(function(l,i){x.fillText(l,540,top+i*sz*1.4+sz*.7)});
+ x.font="600 34px "+f;x.fillStyle="#8C6B2F";if(src(q))x.fillText("— "+src(q),540,900);
+ x.font="500 24px "+f;x.fillStyle="#2A1B12";x.fillText("HIKMATLAR XAZINASI",540,980);
+ var a=document.createElement("a");a.download="hikmat.png";a.href=c.toDataURL("image/png");a.click()}
+document.addEventListener("click",async function(e){
+ var t=e.target;
+ var cat=t.closest("[data-cat]");
+ if(cat){C=cat.getAttribute("data-cat");if(location.hash==="#iqtiboslar"){$("#chips").innerHTML=chips();$("#res").innerHTML=list(filt().slice().reverse())}else{Q="";location.hash="iqtiboslar"}return}
+ var aq=t.closest("[data-q]");if(aq){Q=aq.getAttribute("data-q");C=""}
+ var rm=t.closest("[data-rm]");if(rm){var p=rm.getAttribute("data-rm").split("|");var r=await sb.from("collection_items").delete().eq("collection_id",p[0]).eq("quote_id",p[1]);if(!r.error)S.cols.forEach(function(c){if(c.id===p[0])c.q=c.q.filter(function(x){return x!==p[1]})});route();return}
+ var cd=t.closest("[data-cdel]");if(cd){var cid=cd.getAttribute("data-cdel");var r2=await sb.from("collections").delete().eq("id",cid);if(!r2.error)S.cols=S.cols.filter(function(c){return c.id!==cid});route();return}
+ var ed=t.closest("[data-ed]");if(ed){if(ROLE!=="admin")return;var q=ed.getAttribute("data-ed").split("|"),src2={q:S.allq,a:S.authors,w:S.works,c:S.catRows}[q[0]];E={t:q[0],id:q[1],o:src2.filter(function(x){return x.id===q[1]})[0]};route();return}
+ var dl=t.closest("[data-dl]");if(dl){if(ROLE!=="admin")return;var d=dl.getAttribute("data-dl").split("|");if(!confirm("Rostdan ham oʻchirmoqchimisiz?"))return;
+  var T={q:"quotes",a:"authors",w:"works",c:"categories"}[d[0]];var r3=await sb.from(T).delete().eq("id",d[1]);
+  if(r3.error)return toast("Oʻchirib boʻlmadi");await loadAll();route();toast("Oʻchirildi");return}
+ if(t.closest("[data-ecancel]")){E=null;route();return}
+ var b=t.closest("[data-act]");if(!b)return;var act=b.getAttribute("data-act");
+ if(act==="chiq"){e.preventDefault();await sb.auth.signOut();return}
+ if(act==="google"){await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.href.split("#")[0]}});return}
+ if(act==="amtog"){AM=AM==="kirish"?"royxat":"kirish";route();return}
+ if(act==="tasodif"){if(!S.quotes.length)return toast("Hozircha iqtibos yoʻq");Q=S.quotes[Math.floor(Math.random()*S.quotes.length)].text.split(/\s+/).slice(0,5).join(" ");C="";if(location.hash==="#iqtiboslar")route();else location.hash="iqtiboslar";return}
+ var id=b.parentNode.getAttribute("data-id"),qq=S.quotes.filter(function(x){return x.id===id})[0];if(!qq)return;
+ var tx="«"+qq.text+"»"+(src(qq)?" — "+src(qq):"");
+ if(act==="nusxa"){(navigator.clipboard?navigator.clipboard.writeText(tx):Promise.reject()).then(function(){toast("Nusxa olindi")},function(){toast("Nusxa olib boʻlmadi")})}
+ if(act==="ulash"){if(navigator.share)navigator.share({title:"HIKMATLAR XAZINASI",text:tx}).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(tx).then(function(){toast("Matn nusxalandi")})}
+ if(act==="rasm")rasm(qq);
+ if(act==="sev"){if(!U){toast("Saqlash uchun avval hisobingizga kiring");location.hash="kirish";return}
+  var i=S.favs.indexOf(id),er;
+  if(i>-1){er=(await sb.from("favorites").delete().eq("user_id",U.id).eq("quote_id",id)).error;if(!er)S.favs.splice(i,1)}
+  else{er=(await sb.from("favorites").insert({user_id:U.id,quote_id:id})).error;if(!er)S.favs.push(id)}
+  if(er)return toast("Xatolik yuz berdi. Qayta urinib koʻring");toast(i>-1?"Sevimlilardan olib tashlandi":"Sevimlilarga qoʻshildi");route()}
+});
+document.addEventListener("submit",async function(e){
+ var f=e.target.getAttribute("data-f");if(!f)return;e.preventDefault();var d=fd(e.target);
+ if(f==="auth"){var r;
+  if(AM==="royxat")r=await sb.auth.signUp({email:d.email,password:d.parol,options:{data:{full_name:d.ism},emailRedirectTo:location.href.split("#")[0]}});
+  else r=await sb.auth.signInWithPassword({email:d.email,password:d.parol});
+  if(r.error)return $("#am").textContent=errUz(r.error.message);
+  if(AM==="royxat"&&!r.data.session)return $("#am").textContent="Emailingizga tasdiqlash xati yuborildi. Havolani bosib, soʻng kiring.";
+  await boot();location.hash="";return}
+ if(f==="c"){if(!U){location.hash="kirish";return}var n=d.name.slice(0,80);if(!n)return;
+  var r1=await sb.from("collections").insert({user_id:U.id,name:n}).select().single();
+  if(r1.error)return toast("Xatolik yuz berdi");S.cols.push({id:r1.data.id,name:r1.data.name,q:[]});toast("Toʻplam yaratildi");route();return}
+ if(!/^a[qawc]$/.test(f))return;
+ if(ROLE!=="admin")return toast("Ruxsat yoʻq");
+ var T={aq:"quotes",aa:"authors",aw:"works",ac:"categories"}[f],P;
+ if(f==="aq")P={text:d.text,author_id:d.a||null,work_id:d.w||null,category_id:d.c||null,status:d.st,source_note:d.m||null};
+ if(f==="aa")P={name:d.name,bio:d.bio||null,country:d.country||null,born_year:parseInt(d.born)||null,died_year:parseInt(d.died)||null};
+ if(f==="aw")P={title:d.title,author_id:d.a||null,description:d.desc||null};
+ if(f==="ac")P={name:d.name};
+ var ed=E&&E.t===f.charAt(1)?E:null;
+ if(!ed){if(f==="aa"||f==="ac")P.slug=slug(d.name);if(f==="aw")P.slug=slug(d.title)}
+ var r4=ed?await sb.from(T).update(P).eq("id",ed.id):await sb.from(T).insert(P);
+ if(r4.error)return toast("Saqlab boʻlmadi: ruxsat yoʻq yoki maʼlumot takrorlangan");
+ E=null;await loadAll();route();toast("Saqlandi")});
+document.addEventListener("change",async function(e){
+ var s=e.target.closest("[data-col]");if(!s||!s.value||!U)return;
+ var id=s.parentNode.getAttribute("data-id"),cid=s.value,c=S.cols.filter(function(x){return x.id===cid})[0];
+ if(c&&c.q.indexOf(id)<0){var r=await sb.from("collection_items").insert({collection_id:cid,quote_id:id});if(r.error)toast("Xatolik yuz berdi");else{c.q.push(id);toast("Toʻplamga qoʻshildi")}}
+ s.value=""});
+$("#mavzu").onclick=function(){var r=document.documentElement,dark=r.getAttribute("data-theme")?r.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme: dark)").matches;r.setAttribute("data-theme",dark?"light":"dark")};
+if(CFG_OK){sb.auth.onAuthStateChange(function(ev,s){var id=s&&s.user?s.user.id:null;if(ev!=="INITIAL_SESSION"&&id!==(U?U.id:null))setTimeout(boot,0)});boot()}else{setup()}
+</script>
+</body>
+</html>
